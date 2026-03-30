@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Health Indicators Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent2: #34d399;
+      --border: #1f2937;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(180deg, #020617 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.8rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .card {
+      background: rgba(17, 24, 39, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+
+    .label {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .value {
+      font-size: 1.4rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .value.alt {
+      color: var(--accent2);
+    }
+
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+    }
+
+    .chart img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .chart h3 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+
+    .insights {
+      margin-top: 16px;
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mental Health Indicators Dashboard</h1>
+    <div class="subtitle">Dataset period: 2020-04-23 to 2024-05-28</div>
+
+    <div class="kpis">
+      <div class="card">
+        <div class="label">Rows (Before/After Cleaning)</div>
+        <div class="value">16,092 / 15,386</div>
+      </div>
+      <div class="card">
+        <div class="label">Latest Highest Age Segment</div>
+        <div class="value alt">18-29 years (33.2%)</div>
+      </div>
+      <div class="card">
+        <div class="label">Latest Highest State</div>
+        <div class="value">Kentucky (24.6%)</div>
+      </div>
+      <div class="card">
+        <div class="label">Latest Lowest State</div>
+        <div class="value alt">Nebraska (8.4%)</div>
+      </div>
+    </div>
+
+    <div class="charts">
+      <div class="card chart">
+        <h3>National Trend Over Time</h3>
+        <img src="analysis_output/national_trend.png" alt="National trend chart" />
+      </div>
+      <div class="card chart">
+        <h3>Latest Age Comparison</h3>
+        <img src="analysis_output/latest_age_comparison.png" alt="Age comparison chart" />
+      </div>
+      <div class="card chart">
+        <h3>Top 10 States (Latest Period)</h3>
+        <img src="analysis_output/top10_states_latest.png" alt="Top states chart" />
+      </div>
+    </div>
+
+    <div class="card insights">
+      <h3>Actionable Recommendations</h3>
+      <p>
+        Maintain always-on support programs and prioritize younger segments where symptom prevalence is highest.
+        Use targeted, state-level plans to focus outreach and resources in the highest-burden regions.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
